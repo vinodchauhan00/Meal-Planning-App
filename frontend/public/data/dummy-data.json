@@ -1,0 +1,22 @@
+{
+  "meals": [
+    {
+      "idMeal": "52772",
+      "strMeal": "Chicken Curry",
+      "strArea": "Indian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/1529444830.jpg"
+    },
+    {
+      "idMeal": "52977",
+      "strMeal": "Beef Stroganoff",
+      "strArea": "Russian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/svprys1511176755.jpg"
+    },
+    {
+      "idMeal": "52804",
+      "strMeal": "Vegetable Stir Fry",
+      "strArea": "Chinese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/wyrqqq1468233628.jpg"
+    }
+  ]
+}
